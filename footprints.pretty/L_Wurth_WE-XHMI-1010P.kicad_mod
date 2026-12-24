@@ -1,0 +1,253 @@
+(footprint "L_Wurth_WE-XHMI-1010P"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Shielded Power Inductor, body 10x11.3x10mm, https://www.we-online.com/en/components/products/WE-XHMI#/articles/WE-XHMI-1010-P")
+	(tags "SMT")
+	(property "Reference" "L"
+		(at 0 -6.9 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "b7a8d270-34f4-4cb2-a8d4-8fbc720a9e50")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "22uH"
+		(at 0 6.9 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "953e5719-dac2-4e60-b325-5dce6e0a134f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "da653421-277d-44bb-af97-8348870adf54")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "Inductor"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9474fd4b-6049-45a3-94e6-883783eb829e")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Manufacturer Part Number" "744393605220"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "449ca8dc-ea37-4780-a867-dc3da4dccba9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property ki_fp_filters "Choke_* *Coil* Inductor_* L_*")
+	(sheetname "/charger/")
+	(sheetfile "chargeer.kicad_sch")
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -5.11 5.76)
+		(end -5.11 0)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0f1d92c3-87c8-4e28-bda8-5e81adea1b98")
+	)
+	(fp_line
+		(start -5.11 5.76)
+		(end 5.11 5.76)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3d6629c9-01ef-4f3c-8020-b97fe3b6f44b")
+	)
+	(fp_line
+		(start 0 -5.76)
+		(end 5.11 -5.76)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3428f4d5-ebdf-4c14-aae0-8a0b20aefb54")
+	)
+	(fp_line
+		(start 5.11 -5.76)
+		(end 5.11 5.76)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c1027258-48a1-488f-b572-31c3a94c76c8")
+	)
+	(fp_rect
+		(start -5.5 -6.2)
+		(end 5.5 6.2)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "5f3d8328-a10e-467a-888c-40b6de808b4a")
+	)
+	(fp_line
+		(start -5 -3.15)
+		(end -5 5.65)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "01039c7c-4d6f-47bd-afeb-b7a4fd56addb")
+	)
+	(fp_line
+		(start -5 5.65)
+		(end 5 5.65)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6963f0ca-0658-44f1-aa01-c4689772c658")
+	)
+	(fp_line
+		(start -2.5 -5.65)
+		(end -5 -3.15)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "2fbebf88-fece-4914-a03e-474e5cf1569b")
+	)
+	(fp_line
+		(start 5 -5.65)
+		(end -2.5 -5.65)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a9ee7312-b79a-4022-a2ef-e43c3d2c3350")
+	)
+	(fp_line
+		(start 5 5.65)
+		(end 5 -5.65)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "05c317a3-f107-4def-9704-691cfca3245a")
+	)
+	(fp_text user "Solder Resist"
+		(at 0 -2.95 0)
+		(unlocked yes)
+		(layer "Cmts.User")
+		(uuid "7fd87eab-5cc0-4699-b091-34c9cf98231b")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.075)
+			)
+		)
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "0fa8eea2-eab4-431b-bdd0-4f691e322852")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.075)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -3.2 0)
+		(size 2.5 9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "1d0f07a5-3e54-46f9-b5a8-78ba0d5ead8c")
+	)
+	(pad "2" smd rect
+		(at 3.2 0)
+		(size 2.5 9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "0c6f8901-3f36-46e8-80aa-a19d3db13b16")
+	)
+	(zone
+		(layers "F.Cu" "Dwgs.User")
+		(uuid "b1061c4b-4c63-47b5-971b-4ef88afabcd7")
+		(name "Solder Resist")
+		(hatch full 0.1)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads not_allowed)
+			(copperpour not_allowed)
+			(footprints not_allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy -1.95 5.9) (xy 1.95 5.9) (xy 1.95 -5.9) (xy -1.95 -5.9)
+			)
+		)
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3dmodels/L_Wurth_WE-XHMI-1010P.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

@@ -1,0 +1,226 @@
+(footprint "JST_SH_Vertical_BM04B-SRSS-TB"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "BM04B-SRSS-TB_LFSN_")
+	(tags "Connector")
+	(property "Reference" "J**"
+		(at 2.689 -0.686 0)
+		(layer "F.SilkS")
+		(uuid "1988e45d-94f0-4969-a3de-f37cc85202b0")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Value" "JST_SH_Vertical_BM04B-SRSS-TB"
+		(at 2.689 -0.686 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "37970ae1-4238-4960-8b8c-dbcb70757bc8")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b62e8d81-5840-4818-8633-c80597d47324")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "02d2b015-ef13-4e67-bc4f-7830af44126a")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start 0 0)
+		(end 0 -0.8)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "10ace1e6-ce0d-4800-805a-26521c03cc56")
+	)
+	(fp_line
+		(start 0 0.1)
+		(end 0.8 0.1)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a3673d2e-aae4-4365-bee6-d112f9722fef")
+	)
+	(fp_line
+		(start 1.2 -2.8)
+		(end 4.8 -2.8)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "099acec9-835f-4996-bd40-5dfcd016a30e")
+	)
+	(fp_line
+		(start 6 0.1)
+		(end 5.2 0.1)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b27c485e-f1d9-4dab-ab54-88e3b4455a53")
+	)
+	(fp_line
+		(start 6 0.1)
+		(end 6 -0.8)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "878aec09-fa6d-47b6-a17e-73956c1faeaa")
+	)
+	(fp_circle
+		(center 0.689 1.219)
+		(end 0.689 1.282)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "be79d57f-c22f-4941-a4f7-7ddc332e54fe")
+	)
+	(fp_rect
+		(start -0.8 -3.3)
+		(end 6.8 1.5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "225a213a-7411-43c6-b9b9-c62caab13565")
+	)
+	(fp_line
+		(start 0 -2.8)
+		(end 6 -2.8)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b2dbe48f-e46c-434e-b8b5-c4758162f1d0")
+	)
+	(fp_line
+		(start 0 0.1)
+		(end 0 -2.8)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e666060e-3f5f-45e7-aea4-0be5e30b15c3")
+	)
+	(fp_line
+		(start 6 -2.8)
+		(end 6 0.1)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4df50740-c54f-4e7e-b097-647a25dd95b0")
+	)
+	(fp_line
+		(start 6 0.1)
+		(end 0 0.1)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0b0d2969-a2af-4c46-99d5-4a10b91b9788")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 2.9 1.7 0)
+		(layer "F.Fab")
+		(uuid "072cd871-8bdc-46d5-acf7-6cef3817770e")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.125)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at 1.5 0.45)
+		(size 0.6 1.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "2aeba27e-3d50-4e14-ba47-c248e8a4aa75")
+	)
+	(pad "2" smd rect
+		(at 2.5 0.45)
+		(size 0.6 1.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "54c8c865-c8b4-4208-9fba-067dfb2e244a")
+	)
+	(pad "3" smd rect
+		(at 3.5 0.45)
+		(size 0.6 1.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "a5a7f2e0-164d-4066-90b0-a9ec50ff050f")
+	)
+	(pad "4" smd rect
+		(at 4.5 0.45)
+		(size 0.6 1.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "1258c30d-ef41-4f82-83d6-c192229ecda3")
+	)
+	(pad "MP1" smd rect
+		(at 0.2 -2.075)
+		(size 1.2 1.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "d95a9557-fda6-4c65-96a8-ead37515d654")
+	)
+	(pad "MP2" smd rect
+		(at 5.8 -2.075)
+		(size 1.2 1.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "30061ef1-38a5-4b09-ac01-1826c6e182e9")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3dmodels/BM04B-SRSS-TB_LF__SN_.stp"
+		(offset
+			(xyz 54.31000056 13.10000018 -20.45000046)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 0)
+		)
+	)
+)
