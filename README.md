@@ -9,7 +9,7 @@ It also drives the display, handles the user interface, and monitors voltage and
 With the 10 A charge limit, charging at the full 240 W requires a battery voltage above roughly 24 V.
 Smaller packs charge at lower power. For good efficiency, I recommend at least 10S.
 
-![Angled 3D render of the power bank board](graphics/240WPD-Powebank.png)
+![Angled 3D renders of the power bank board](graphics/240WPD-Powebank-banner.png)
 
 ## Specifications
 
