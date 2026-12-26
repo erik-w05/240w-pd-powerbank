@@ -24,8 +24,7 @@ Smaller packs charge at lower power. For good efficiency, I recommend at least 1
 ### Protection Features
 
 - **USB-C:** short-circuit, overvoltage and transient voltage protection for VBUS, CC and data
-- **Battery:**
-- Overvoltage protection (63.75 V max)
+- **Battery:** Overvoltage protection (63.75 V max), Inrush current limiting
 - Transient voltage suppression
 - Short-circuit protection provided by the BQ25756 (no "real" disconnect)
 
