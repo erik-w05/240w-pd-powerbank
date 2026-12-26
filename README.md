@@ -9,6 +9,8 @@ It also drives the display, handles the user interface, and monitors voltage and
 With the 10 A charge limit, charging at the full 240 W requires a battery voltage above roughly 24 V.
 Smaller packs charge at lower power. For good efficiency, I recommend at least 10S.
 
+![Angled 3D render of the power bank board](graphics/240WPD-Powebank.png)
+
 ## Specifications
 
 - **USB-C:** USB PD 3.2 EPR with PPS and AVS, bidirectional, up to 48 V @ 5 A (240 W)
