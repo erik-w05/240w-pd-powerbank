@@ -53,11 +53,13 @@ Smaller packs charge at lower power. For good efficiency, I recommend at least 1
 - MOSFETs in a back-to-back configuration for true bidirectional cutoff
 - AP74502HQ power switch IC
 
-## Inspiration & Motivation
+## Motivation & Credits
 
 My old powerbank recently broke down, and I had always wanted a USB-C powerbank for all sorts of things,
 like powering a mobile soldering iron. The existing boards on the market, such as the IP2366 boards from AliExpress, 
 didn't satisfy me because they often have low efficiency and get hot during continuous operation. 
 That's why I decided to make my own, with the goal of creating an efficient, configurable and reasonably priced board.
 
+Additionally I got inspired by the PD240W project from Théo Heng, which converts USB-C power into a 240w Lab bench power supply. Please take a look!
+https://github.com/theohg/PD240W
 
